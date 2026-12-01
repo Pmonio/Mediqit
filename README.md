@@ -1,4 +1,23 @@
 # Mediqit
+
+A healthcare supplies and home diagnostics startup website with a pre-launch waitlist. This repository demonstrates web product development, API integration and privacy-conscious subscriber handling.
+
+## Engineering features
+
+- Responsive website and progressive web app with offline navigation.
+- Waitlist API with input validation, consent records and duplicate rejection.
+- Brevo contact synchronization and private Blob persistence.
+- Instance-local throttling and automated validation tests.
+
+## Local verification
+
+```sh
+npm ci
+npm test
+```
+
+Tests cover validation, consent, throttling and persistence failures without writing live subscriber data.
+
 ## Maintenance and verification
 
 - `npm ci` installs the locked dependencies; `npm test` tests validation, plus-address emails, consent records, local throttling and persistence failures without writing live subscriber data.
